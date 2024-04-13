@@ -1,5 +1,14 @@
 # 設計
 
+## システム構成
+TBD
+
+## API Doc
+* [仕様書ダウンロード](https://you-know-j3fh.onrender.com/api/schema)
+* [仕様書](https://you-know-j3fh.onrender.com/api/docs/)
+* [Redoc](https://you-know-j3fh.onrender.com/api/redoc/)
+※後でURL変更予定
+
 ## E-R図
 <details>
 <summary>ここをクリック</summary>
