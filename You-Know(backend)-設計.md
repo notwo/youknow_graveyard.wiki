@@ -4,5 +4,5 @@
 <details>
 <summary>ここをクリック</summary>
 
-![youknow_er drawio](https://github.com/notwo/youknow/assets/2118233/552a1962-bfac-42b9-9a47-578347ed510f)
+<img src="https://github.com/notwo/youknow/assets/2118233/552a1962-bfac-42b9-9a47-578347ed510f" width="1200"> 
 </details>
